@@ -1,0 +1,9 @@
+# 本仓库是 skill 本身，不应有 HANDOFF.md（那是用户项目里的本地文档）
+HANDOFF.md
+node_modules/
+__pycache__/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log
